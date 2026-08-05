@@ -78,7 +78,8 @@ class TrinoApi(Api):
       port=self.server_port,
       client_session=self.trino_session,
       http_scheme=self.http_scheme,
-      auth=self.auth
+      auth=self.auth,
+      verify=self.options.get('verify', True)
     )
 
   def get_auth_password(self):
